@@ -1,4 +1,4 @@
-
+_*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home)*_  
 ***  
 **> on Ubuntu (server&client)**  
 
@@ -40,4 +40,5 @@ _start **sslocal** on client_
 
 **> on Android (client)**  
 **[Shadowsocks @ _google playstore_](https://play.google.com/store/apps/details?id=com.github.shadowsocks)**  
-***
+***  
+_*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home)*_  
