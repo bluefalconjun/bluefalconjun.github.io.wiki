@@ -19,7 +19,7 @@ _config format for server/client._
      "method":"aes-256-cfb",  
     } 
   
-_use **supervisor** to auto start **ssserver** on host server._  
+_use **supervisor** to auto start **ssserver** on host._  
 
     /etc/supervisor/supervisord.conf:
     [program:shadowsocks]
