@@ -1,1 +1,1 @@
-`check every variable which leads you to unknown`
+`check every variables which leads you to unknown`
