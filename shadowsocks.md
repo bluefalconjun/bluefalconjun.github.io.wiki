@@ -1,8 +1,8 @@
 
 ***  
-**> install on Ubuntu (server&client)**  
+**> on Ubuntu (server&client)**  
 
-_cmd to install the ss server/client in python version._  
+_install the ss server/client in python version._  
 
     sudo apt-get install pip
     sudo pip install shadowsocks
@@ -14,32 +14,30 @@ _config format for server/client._
     {  
      "server":"xx.xx.xx.xx",  
      "server_port":xx,  
-     "local_port":xx,    //only needs in client use
+     "local_port":xx,    //clients only
      "password":"xxxxx",  
      "method":"aes-256-cfb",  
     } 
   
 _use **supervisor** to auto start **ssserver** on host server._  
 
-    supervisord.conf:
+    /etc/supervisor/supervisord.conf:
     [program:shadowsocks]
     command=ssserver -c /etc/ss.cfg
     autostart=true
     autorestart=true
     user=root
 
-_cmd to start **sslocal**_  
+_start **sslocal** on client_  
 
-    sudo sslocal -c /etc/ss.cfg -d start
-
-***
+    sudo sslocal -c /etc/ss.cfg -d start  
 
 ***
 
-**> install on Windows (client)**
-
+**> on Windows (client)**  
+**[shadowsocks-csharp @ _github_](https://github.com/shadowsocks/shadowsocks-csharp)**  
 ***
 
-**> install on Android (client)**
-
+**> on Android (client)**  
+**[Shadowsocks @ _google playstore_](https://play.google.com/store/apps/details?id=com.github.shadowsocks)**  
 ***
