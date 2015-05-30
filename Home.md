@@ -1,5 +1,6 @@
 **Welcome to the bluefalconjun.github.io wiki!**
 
-**> shadowsocks**
+**> [shadowsocks](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/shadowsocks)**
+
 
 
