@@ -1,1 +1,1 @@
-`check every variables which leads you to unknown`
+`Code is poetry`
