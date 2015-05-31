@@ -4,7 +4,7 @@ _*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home
 
 _install the ss server/client in python version._  
 
-    sudo apt-get install pip
+    sudo apt-get install python-pip privoxy
     sudo pip install shadowsocks
     sudo pip install -U shadowsocks  //update ss   
 
