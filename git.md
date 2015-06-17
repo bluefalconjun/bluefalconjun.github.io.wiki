@@ -1,5 +1,11 @@
 _*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home)*_
 ***  
+_**generate config**_  
+
+    sudo git config --system --add ui.color auto //-> /etc/gitconfig
+    sudo git config --global --add user.name[email] xxx //-> ~/.gitconfig
+    sudo git config --local --add xxx.xxx xxx //-> $project_path/.gitconfig
+
 _**~/.gitconfig**_  
 
     [color]
