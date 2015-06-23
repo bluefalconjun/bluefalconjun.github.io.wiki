@@ -7,6 +7,8 @@
 **> [shadowsocks](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/shadowsocks)**  
 **> [synergy](http://synergy-project.org/)**
 ***
-
+**System**  
+**> [ubuntu](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/ubuntu)**  
+***
 
 
