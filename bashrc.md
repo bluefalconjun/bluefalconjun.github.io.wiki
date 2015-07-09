@@ -1,6 +1,8 @@
 _*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home)*_  
 ***  
 
+Try ohmyzsh, then forget bashrc, buddy.
+
 _**bashrc:**_  
 
     force_color_prompt=yes
