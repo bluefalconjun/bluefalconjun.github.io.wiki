@@ -5,5 +5,10 @@ _*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home
 **> [Media](http://source.android.com/devices/media.html)**  
 **> [TV](http://source.android.com/devices/tv/index.html)**  
 
+**> [CoreTech](http://source.android.com/devices/tech/index.html)**  
+**>> [Performance Tuning](http://source.android.com/devices/tech/debug/tuning.html)**  
+**>> [HAL Reference](http://source.android.com/devices/halref/index.html)**  
+
+
 ***  
 _*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home)*_  
