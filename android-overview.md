@@ -1,6 +1,7 @@
 _*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home)*_  
 ***  
-**> system dialog**  
+**> [Interface&Arch](http://source.android.com/devices/index.html)**  
+
 
 ***  
 _*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home)*_  
