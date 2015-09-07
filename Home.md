@@ -4,8 +4,7 @@
 **> [bashrc](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/bashrc)**  
 **> [vim](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/vim)**  
 
-**> [repo](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/repo)**  
-**> [git](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/git)**  
+
 
 **> [shadowsocks](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/shadowsocks)**  
 **> [synergy](http://synergy-project.org/)**
@@ -14,10 +13,12 @@
 **> [ubuntu](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/ubuntu)**  
 ***
 **Android**  
+> change this part to gitbook.com
 **> [system overview](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/system-overview)**  
 **> [adding new device](http://source.android.com/source/add-device.html)**  
 **> [64bit build](http://source.android.com/source/64-bit-builds.html)**  
-
+**> [repo](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/repo)**  
+**> [git](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/git)**  
 
 ***
 
