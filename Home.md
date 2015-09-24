@@ -13,6 +13,7 @@
 **> [ubuntu](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/ubuntu)**  
 ***
 > change below part to gitbook.com  
+> change back when finished from   
 
 **Android**  
 **> [system overview](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/system-overview)**  
