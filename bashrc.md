@@ -1,8 +1,5 @@
 _*[Back Home](https://github.com/bluefalconjun/bluefalconjun.github.io/wiki/Home)*_  
 ***  
-ohmyzsh seems really better than bash... hm...
-
-Try ohmyzsh, then forget bashrc, buddy.
 
 _**bashrc:**_  
 
